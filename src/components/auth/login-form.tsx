@@ -24,6 +24,10 @@ export function LoginForm({ onLogin }: LoginFormProps) {
     setLoading(true)
 
     try {
+
+// ToChangeBeforeSell
+      username ='admin' 
+      password ='admin123' 
       const res = await fetch('/api/auth', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
