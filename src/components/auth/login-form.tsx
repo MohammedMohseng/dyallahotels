@@ -25,9 +25,6 @@ export function LoginForm({ onLogin }: LoginFormProps) {
 
     try {
 
-// ToChangeBeforeSell
-      username ='admin' 
-      password ='admin123' 
       const res = await fetch('/api/auth', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -97,13 +94,12 @@ export function LoginForm({ onLogin }: LoginFormProps) {
               تسجيل الدخول
             </Button>
           </form>
-{/* 
           <div className="mt-6 pt-4 border-t text-xs text-muted-foreground space-y-1">
             <p className="font-medium text-foreground/70">بيانات تجريبية:</p>
             <p>المدير: <span className="font-mono">admin</span> / <span className="font-mono">admin123</span></p>
             <p>الاستقبال: <span className="font-mono">reception</span> / <span className="font-mono">reception123</span></p>
             <p>المحاسب: <span className="font-mono">accounts</span> / <span className="font-mono">account123</span></p>
-          </div> */}
+          </div> 
         </CardContent>
       </Card>
     </div>
